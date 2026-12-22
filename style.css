@@ -1,0 +1,45 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#board {                /* oli #tahvel */
+  background: black;
+  cursor: crosshair;
+  touch-action: none;   /* telefonis ei keri leht joonistamise ajal */
+}
+
+button {
+  font-size: 18px;
+  padding: 8px 20px;
+  margin: 10px 4px;
+}
+
+#tulemus {
+  font-size: 24px;
+}
+
+/* tahvel ja näide kõrvuti */
+#area {                 /* oli #ala */
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;      /* kitsal ekraanil läheb näide alla */
+  gap: 20px;
+}
+
+#example {              /* oli #naide */
+  width: 320px;
+  height: 320px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+#example[hidden] {      /* oli #naide[hidden] */
+  display: none;
+}
+
+/* parajasti valitud režiimi nupp */
+.valitud {
+  background: #c62828;
+  color: white;
+}

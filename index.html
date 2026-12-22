@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiina keelsed numbrid</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- TensorFlow.js käivitab mudeli brauseris -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+    <!-- Hanzi Writer näitab ette, kuidas märki kirjutada -->
+    <script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.7.3/dist/hanzi-writer.min.js"></script>
+</head>
+<body>
+    <h1>Hiina keelsed numbrid</h1>
+    <div>
+        <button id="learn">Õpi</button>
+        <button id="play">Mängi</button>
+    </div>
+    <h2 id="task"></h2>
+    <div id="area">
+        <canvas id="board" width="320" height="320"></canvas>
+        <div id="example" hidden></div>
+    </div>
+    <div>
+        <button id="guess" disabled>Kontrolli</button>
+        <button id="clear">Puhasta</button>
+        <button id="next">Järgmine</button>
+    </div>
+    <p id="tulemus">Laen mudelit...</p>
+    <p id="punktid"></p>
+    <script src="script.js"></script>
+</body>
+</html>
